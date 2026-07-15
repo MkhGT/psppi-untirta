@@ -104,7 +104,7 @@ export default function Home() {
                       Prof. Dr. Ir. Wahyu Susihono, IPM., ASEAN Eng.
                     </td>
                     <td className="border border-gray-400 py-2">
-                      Prof., Dr., Ir., IPM., ASEAN Eng.
+                      Prof., Dr., Ir., IPM., ASEAN Eng
                     </td>
                   </tr>
                   <tr>
