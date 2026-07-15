@@ -44,9 +44,7 @@ export default function Home() {
                 <tr>
                   <td className="border px-4 py-2">Periode Pendaftaran</td>
                   <td className="border px-4 py-2 text-center"></td>
-                  <td className="border px-4 py-2 text-center">
-                    1 Juli - 25 Juli 2026
-                  </td>
+                  <td className="border px-4 py-2 text-center">1 Juli - 25 Juli 2026</td>
                 </tr>
                 <tr>
                   <td className="border px-4 py-2">Seleksi</td>
